@@ -1,0 +1,40 @@
+# Cooldowns for every power, in SECONDS (decimals are fine, 0 = no cooldown).
+# Change a number, save, then run /tier reload.
+cooldowns:
+  f-blind: 60            # F  - Blind (F key)
+  f-pull: 85             # F  - Pull (Shift+F)
+  d-dash: 30             # D  - Dash (F key)
+  d-shove: 75            # D  - Shove (Shift+F)
+  c-shrink: 30           # C  - Shrink (F key)
+  b-shockwave: 25        # B  - Shockwave (F key)
+  b-lava-chicken: 95     # B  - Lava Chicken (Shift+F)
+  a-blink: 30            # A  - Blink (F key)
+  s-laser: 85            # S  - Laser Cannon (F key)
+  s-strength-recharge: 20  # S - Combo Rush: wait after the 7s Strength ends before a new 5-hit combo counts
+  s-freeze: 30           # S  - Shield-stun freeze (5 stuns): wait after a freeze before the next one
+  x-tier: 120            # X  - EVERY power an X-tier player uses has this cooldown (120 = 2 minutes)
+
+# Tier points (0-5, craft the Tier Point item and right-click it to gain one).
+# The list position = how many points you have: first number is 0x, last is 5x.
+# 5x is the normal strength. Fewer points = less damage and a longer cooldown.
+# damage-multiplier:   1.0 = full damage, 0.5 = half damage (shove, shockwave, lava chicken, laser)
+# cooldown-multiplier: 1.0 = normal cooldown, 1.5 = 50% longer (X-tier ignores this, it always uses x-tier above)
+tier-points:
+  damage-multiplier:   [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  cooldown-multiplier: [1.5, 1.4, 1.3, 1.2, 1.1, 1.0]
+
+# Black tab-list skin for invisible S-tier players (optional).
+# Minecraft only loads skins that Mojang has signed, so make one:
+#   1. Go to https://mineskin.org and upload black_skin.png (a solid black skin)
+#   2. Copy the "value" and "signature" it gives you into the two lines below
+#   3. Restart the server or run /tier reload
+# Leave "value" empty to skip the skin change (the glitched tab name still works).
+invisible-skin:
+  value: ""
+  signature: ""
+
+# Song for B-tier's Lava Chicken (shift+F), cut off after 15 seconds.
+# The real song needs a resource pack: put its sound event name here (e.g. "yourpack:lava_chicken").
+# Default is a vanilla disc so it works without a pack.
+lava-chicken:
+  sound: "minecraft:music_disc.pigstep"

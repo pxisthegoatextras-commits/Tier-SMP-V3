@@ -1,0 +1,29 @@
+name: TierRanks
+version: 1.5.0
+main: me.tierranks.TierRanksPlugin
+api-version: '1.21'
+description: ?/F/D/C/B/A/S tier ranks (+ secret X), each with a unique combat ability.
+
+commands:
+  rank:
+    description: View or manage tier ranks
+    usage: /tier <info|list|menu|set|clear|reload>
+    aliases: [tier]
+  control:
+    description: S-tier controls (e.g. /control invis)
+    usage: /control invis [on|off]
+  ability:
+    description: Use your rank's active ability (same as pressing F)
+    usage: /ability [tier] [shift]
+  power:
+    description: Choose which tier powers you have
+    usage: /power <list|add|remove|set|clear|bind|allow|disallow>
+    aliases: [xpower]
+  tierpoints:
+    description: Check your tier points (0-5) and how strong your powers are
+    usage: /tierpoints [check <player>]
+
+permissions:
+  tierranks.admin:
+    description: Allows setting and clearing ranks
+    default: op
